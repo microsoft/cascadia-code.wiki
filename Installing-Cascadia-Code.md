@@ -1,0 +1,51 @@
+**You can install the latest version of Cascadia Code from the releases page here:** https://github.com/microsoft/cascadia-code/releases
+
+Clicking on the Cascadia.ttf file will download it to your machine. From there, open the file. This will open a new window displaying the characters included in the font along with the font displayed at different sizes. This window should have an "Install" button that will install the font on your machine when clicked.
+
+👉 **Note:** If you have previously installed a version of Cascadia Code, please uninstall the previous version *prior* to installing a new version. Not doing so can result in improper rendering. 
+
+## Installing Cascadia Code in VS Code
+
+1. Go to `File > Preferences` or hit `Ctrl + ,` in VS Code.
+2. Enter "Font Face" in search field.
+3. Enter following in Font Face option: `'Cascadia Code', Consolas, 'Courier New', monospace`.
+4. Enable `Font Ligatures` option available just below 'Font Face'.
+5. Press `Enter` and you're good to go.
+
+> Note: If you've installed font and it does not get applied in VS Code, try restarting VS Code.
+
+![VS Code Settings](images/vscode-ligature-settings.png "VS Code Ligatures Setting")
+
+## Setting Cascadia Code in Visual Studio 2019
+
+1. Go to `Tools > Options` in Visual Studio 2019.
+2. Enter "Fonts and Colors" in search field or go to `Environment > Fonts and Colors`.
+3. Select `Text Editor` in `Show settings for:`.
+4. In the `Fonts` Dropdown select `Cascadia Code`.
+5. Press `Ok` and you're good to go.
+
+> Note: If you've installed the font and it does not get applied in Visual Studio 2019, try restarting Visual Studio 2019.
+
+![Visual Studio 2019 Settings](images/vs2019-font-settings.png "Visual Studio 2019 Font Settings")  
+
+## Setting Cascadia Code in Windows Terminal (Preview)
+
+1. Go to the Dropdown `Preferences` or hit `Ctrl + ,` in Windows Terminal (Preview).
+2. Open the `profiles.json` in an editor like VS Code.
+3. Scroll down to the `"profiles"` Property.
+4. Look for your desired profile.
+5. Change the `"fontFace"` attribute to `"fontFace": "Cascadia Code"`.
+
+![Windows Terminal (Preview) Settings](images/windows-terminal-preview-font-settings.png "Windows Terminal (Preview) Font Settings")
+
+![Windows Terminal (Preview) Settings](images/windows-terminal-preview-font-settings-json.png "Windows Terminal (Preview) Font Settings")
+
+## Setting Cascadia Code in IntelliJ IDE 2019
+
+1. Go to the Dropdown `File > Settings` or hit `Ctrl + Alt + S` in IntelliJ IDE 2019.
+2. Enter "Appearance" in search field or go to `Editor > Font`.
+4. Select `Cascadia Code` in the Dropdown.
+5. Select Enable Font Ligatures
+6. Press Ok and you're good to go.
+
+![IntelliJ IDE 2019 Settings](images/intellij-ide-2019-font-settings.png "IntelliJ IDE 2019 Font Settings")
