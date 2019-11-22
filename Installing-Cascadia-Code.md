@@ -14,7 +14,7 @@ Clicking on the Cascadia.ttf file will download it to your machine. From there, 
 
 > Note: If you've installed font and it does not get applied in VS Code, try restarting VS Code.
 
-![VS Code Settings](images/vscode-ligature-settings.png "VS Code Ligatures Setting")
+![VS Code Settings](https://github.com/microsoft/cascadia-code/blob/master/images/vscode-ligature-settings.png "VS Code Ligatures Setting")
 
 ## Setting Cascadia Code in Visual Studio 2019
 
@@ -26,7 +26,7 @@ Clicking on the Cascadia.ttf file will download it to your machine. From there, 
 
 > Note: If you've installed the font and it does not get applied in Visual Studio 2019, try restarting Visual Studio 2019.
 
-![Visual Studio 2019 Settings](images/vs2019-font-settings.png "Visual Studio 2019 Font Settings")  
+![Visual Studio 2019 Settings](https://github.com/microsoft/cascadia-code/blob/master/images/vs2019-font-settings.png "Visual Studio 2019 Font Settings")  
 
 ## Setting Cascadia Code in Windows Terminal (Preview)
 
@@ -36,9 +36,9 @@ Clicking on the Cascadia.ttf file will download it to your machine. From there, 
 4. Look for your desired profile.
 5. Change the `"fontFace"` attribute to `"fontFace": "Cascadia Code"`.
 
-![Windows Terminal (Preview) Settings](images/windows-terminal-preview-font-settings.png "Windows Terminal (Preview) Font Settings")
+![Windows Terminal (Preview) Settings](https://github.com/microsoft/cascadia-code/blob/master/images/windows-terminal-preview-font-settings.png "Windows Terminal (Preview) Font Settings")
 
-![Windows Terminal (Preview) Settings](images/windows-terminal-preview-font-settings-json.png "Windows Terminal (Preview) Font Settings")
+![Windows Terminal (Preview) Settings](https://github.com/microsoft/cascadia-code/blob/master/images/windows-terminal-preview-font-settings-json.png "Windows Terminal (Preview) Font Settings")
 
 ## Setting Cascadia Code in IntelliJ IDE 2019
 
@@ -48,4 +48,4 @@ Clicking on the Cascadia.ttf file will download it to your machine. From there, 
 5. Select Enable Font Ligatures
 6. Press Ok and you're good to go.
 
-![IntelliJ IDE 2019 Settings](images/intellij-ide-2019-font-settings.png "IntelliJ IDE 2019 Font Settings")
+![IntelliJ IDE 2019 Settings](https://github.com/microsoft/cascadia-code/blob/master/images/intellij-ide-2019-font-settings.png "IntelliJ IDE 2019 Font Settings")
