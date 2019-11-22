@@ -50,7 +50,7 @@ Clicking on the Cascadia.ttf file will download it to your machine. From there, 
 
 ![IntelliJ IDE 2019 Settings](https://github.com/microsoft/cascadia-code/blob/master/images/intellij-ide-2019-font-settings.png "IntelliJ IDE 2019 Font Settings")
 
-## Installation Via Chocolatey (unofficial from [zunderscore](https://github.com/zunderscore))
+## Installation Via Chocolatey (unofficial, by [zunderscore](https://github.com/zunderscore))
 
 [Chocolatey](https://chocolatey.org) users can download and install the latest release of Cascadia Code or any of its variants via the following packages:
 
