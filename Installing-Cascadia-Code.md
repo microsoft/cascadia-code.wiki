@@ -75,6 +75,7 @@ If you have any issues installing/upgrading a package please go to that package'
 ## A note on PowerLine
 
 If you set Cascadia Code PL to be your font for PowerLine, be sure to also set:
+
 `
 Set-PowerLinePrompt -PowerLineFont
 `
