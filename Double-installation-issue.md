@@ -1,6 +1,6 @@
 ![Overlapping glyphs](https://user-images.githubusercontent.com/1907152/66432932-7cc9da80-ea1f-11e9-864d-9e813968dbb5.png)
 
-Does your Cascadia Code look something like the above where glyphs overlap one another? This is a common problem when multiple versions of the font are installed in the system. Thanks to ForNeVer for an [analysis and fix for this problem](https://github.com/microsoft/cascadia-code/issues/150#issuecomment-539873102) copied below. 
+Does your Cascadia Code look something like the above where glyphs overlap one another? This is a common problem when multiple versions of the font are installed in the system. Thanks to [ForNeVer](https://github.com/ForNeVeR) for an [analysis and fix for this problem](https://github.com/microsoft/cascadia-code/issues/150#issuecomment-539873102) copied below. 
 
 ***
 
