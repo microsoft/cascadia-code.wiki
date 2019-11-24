@@ -71,3 +71,12 @@ choco upgrade cascadiamonopl
 ```
 
 If you have any issues installing/upgrading a package please go to that package's page (e.g. [Cascadia Code](https://chocolatey.org/packages/cascadiacode)) and follow the [Chocolatey triage process](https://chocolatey.org/docs/package-triage-process).
+
+## A note on PowerLine
+
+If you set Cascadia Code PL to be your font for PowerLine, be sure to also set:
+`
+Set-PowerLinePrompt -PowerLineFont
+`
+
+This will tell PowerLine that you are using a compatible font (as in, it contains the required characters). By default, the code assumes fonts don't include the codepoints and instead uses the "Left Half Block" character. 
