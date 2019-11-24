@@ -2,7 +2,7 @@
 
 Clicking on the Cascadia.ttf file will download it to your machine. From there, open the file. This will open a new window displaying the characters included in the font along with the font displayed at different sizes. This window should have an "Install" button that will install the font on your machine when clicked.
 
-👉 **Note:** If you have previously installed a version of Cascadia Code, please uninstall the previous version *prior* to installing a new version. Not doing so can result in improper rendering. 
+👉 **Note:** If you have previously installed a version of Cascadia Code, please uninstall the previous version *prior* to installing a new version. Not doing so can result in improper rendering. Please see the [double install page if you should run into issues](https://github.com/microsoft/cascadia-code/wiki/Double-installation-issue)
 
 ## Installing Cascadia Code in VS Code
 
