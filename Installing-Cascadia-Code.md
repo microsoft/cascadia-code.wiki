@@ -2,9 +2,9 @@
 
 The variants are as follows:
 - Cascadia Code (`Cascadia.ttf`) Coding ligatures turned on
-- Cascadia Code PL (`CascadiaPL.ttf`) Coding ligatures turned on and Powerline characters added
+- Cascadia Code PL (`CascadiaPL.ttf`) Coding ligatures turned on with Powerline characters
 - Cascadia Mono (`CascadiaMono.ttf`) Coding ligatures turned off
-- Cascadia Mono PL (`CascadiaMonoPL.ttf`) Coding ligatures turned off and Powerline characters added
+- Cascadia Mono PL (`CascadiaMonoPL.ttf`) Coding ligatures turned off with Powerline characters
 
 
 Clicking on the Cascadia.ttf file (or any of the others) will download it to your machine. From there, open the file. This will open a new window displaying the characters included in the font along with the font displayed at different sizes. This window should have an "Install" button that will install the font on your machine when clicked.
