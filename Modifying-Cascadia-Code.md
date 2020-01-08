@@ -47,7 +47,7 @@ pip3 install git+https://github.com/daltonmaag/vttLib.git
 5) Build the font from source:
 
 ```
-python3 build.py sources
+python3 build.py
 ```
 
 This will build the TTF font in the "build" folder. 
