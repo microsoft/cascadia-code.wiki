@@ -82,6 +82,27 @@ Or install all at once:
 
 If you have any issues installing/upgrading a package please go to that package's page (e.g. [Cascadia Code](https://chocolatey.org/packages/cascadiacode)) and follow the [Chocolatey triage process](https://chocolatey.org/docs/package-triage-process).
 
+## Installation Via Scoop (unofficial, by [sbatten](https://github.com/sbatten))
+Add the bucket
+
+```scoop bucket add nerd-fonts
+```
+
+Install the fonts
+
+```scoop install Cascadia-Code
+scoop install Cascadia-Mono
+scoop install Cascadia-PL
+scoop install Cascadia-MonoPL
+```
+Update the fonts
+
+```scoop update Cascadia-Code
+scoop update Cascadia-Mono
+scoop update Cascadia-PL
+scoop update Cascadia-MonoPL
+```
+
 ## A note on PowerLine
 
 If you set Cascadia Code PL to be your font for PowerLine, be sure to also set:
