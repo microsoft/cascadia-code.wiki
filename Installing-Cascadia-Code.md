@@ -91,14 +91,16 @@ scoop bucket add nerd-fonts
 
 Install the fonts
 
-```scoop install Cascadia-Code
+```
+scoop install Cascadia-Code
 scoop install Cascadia-Mono
 scoop install Cascadia-PL
 scoop install Cascadia-MonoPL
 ```
 Update the fonts
 
-```scoop update Cascadia-Code
+```
+scoop update Cascadia-Code
 scoop update Cascadia-Mono
 scoop update Cascadia-PL
 scoop update Cascadia-MonoPL
