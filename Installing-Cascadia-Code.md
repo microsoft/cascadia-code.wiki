@@ -85,7 +85,8 @@ If you have any issues installing/upgrading a package please go to that package'
 ## Installation Via Scoop (unofficial, by [sbatten](https://github.com/sbatten))
 Add the bucket
 
-```scoop bucket add nerd-fonts
+```
+scoop bucket add nerd-fonts
 ```
 
 Install the fonts
