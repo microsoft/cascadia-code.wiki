@@ -13,7 +13,7 @@ Clicking on the Cascadia.ttf file (or any of the others) will download it to you
 
 ## Installing Cascadia Code in VS Code
 
-1. Go to `File > Preferences` or hit `Ctrl + ,` in VS Code.
+1. Go to `File > Preferences > Settings` or hit `Ctrl + ,` in VS Code.
 2. Enter "Font Face" in search field.
 3. Enter following in Font Face option: `'Cascadia Code', Consolas, 'Courier New', monospace`.
 4. Enable `Font Ligatures` option available just below 'Font Face'.
@@ -21,7 +21,7 @@ Clicking on the Cascadia.ttf file (or any of the others) will download it to you
 
 > Note: If you've installed font and it does not get applied in VS Code, try restarting VS Code.
 
-![VS Code Settings](https://github.com/microsoft/cascadia-code/blob/master/images/vscode-ligature-settings.png "VS Code Ligatures Setting")
+![VS Code Settings](https://user-images.githubusercontent.com/441243/71772941-2d555680-2f09-11ea-90da-980b664e34f8.png "VS Code Ligatures Setting")
 
 ## Setting Cascadia Code in Visual Studio 2019
 
