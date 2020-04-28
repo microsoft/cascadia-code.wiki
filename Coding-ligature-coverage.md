@@ -2,7 +2,7 @@ If there's other ligatures that you would like to see added, please file an issu
 
 ## List of code ligatures supported:
 
-`
+```
 <|||
 <==>
 <!--
@@ -132,4 +132,4 @@ $>
 //
 __
 ~~
-`
+```
