@@ -1,10 +1,9 @@
 **You can download a zip containing the latest version of Cascadia Code from the releases page here:** https://github.com/microsoft/cascadia-code/releases
 
-The variants contained within are as follows:
-- Cascadia Code (`Cascadia.ttf`) Coding ligatures turned on
-- Cascadia Code PL (`CascadiaPL.ttf`) Coding ligatures turned on with Powerline characters
-- Cascadia Mono (`CascadiaMono.ttf`) Coding ligatures turned off
-- Cascadia Mono PL (`CascadiaMonoPL.ttf`) Coding ligatures turned off with Powerline characters
+The variants contained within are:
+-  `Cascadia Code`: standard version of Cascadia
+-  `Cascadia Mono`: version of Cascadia that doesn't have ligatures
+-  `Cascadia (Code|Mono) PL`: version of Cascadia that has embedded Powerline symbols
 
 For optimal rendering quality, we recommend using the TTF version on Windows and any other OS that employs TrueType hinting. The OTF version is supplied for users who prefer that format. 
 
