@@ -78,7 +78,7 @@ choco upgrade cascadiamonopl
 ```
 
 Or install all at once:
-`choco install cascadiafonts --version=1911.21`
+`choco install cascadiafonts`
 
 If you have any issues installing/upgrading a package please go to that package's page (e.g. [Cascadia Code](https://chocolatey.org/packages/cascadiacode)) and follow the [Chocolatey triage process](https://chocolatey.org/docs/package-triage-process).
 
