@@ -5,7 +5,13 @@ The variants contained within are:
 -  `Cascadia Mono`: version of Cascadia that doesn't have ligatures
 -  `Cascadia (Code|Mono) PL`: version of Cascadia that has embedded Powerline symbols
 
-For optimal rendering quality, we recommend using the TTF version on Windows and any other OS that employs TrueType hinting. The OTF version is supplied for users who prefer that format. 
+The download zip contains various file formats:
+- `ttf variable`: we recommend this version for all users, particularly those on Windows or any other OS that employs TrueType hinting. It offers the greatest diversity of weight options (anything from 200-700).
+- `ttf static`: in the rare situation where the above variable font version is not supported, or a singular weight is preferred to the entire range, static formats are supplied. However, please note they do not have the same degree of hinting quality as the variable font versions.
+- `otf static`: for users who prefer OTF format fonts, otf static instances are provided. At this time we do not have a variable font OTF version. 
+- `WOFF2`: These versions are provided for the purposes of web use, and are available both as variable fonts, and static instances. 
+
+Whichever format you prefer to install, we **do not** recommend installing more than one as it can cause naming issues within the OS. 
 
 Once unzipped, open the font file—this will open a new window displaying the characters included in the font along with the font displayed at different sizes. This window should have an "Install" button that will install the font on your machine when clicked.
 
