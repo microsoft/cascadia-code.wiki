@@ -24,6 +24,8 @@ Once unzipped, open the font file—this will open a new window displaying the c
 3. Enter following in Font Face option: `'Cascadia Code', Consolas, 'Courier New', monospace`.
 4. Enable `Font Ligatures` option available just below 'Font Face'.
 5. Press `Enter` and you're good to go.
+6. To customize weight, enter "Font Weight" in search field. 
+7. Select, or type in, the desired font weight (the latest version of VS Code allows manual entry of any font weight). 
 
 > Note: If you've installed font and it does not get applied in VS Code, try restarting VS Code.
 
